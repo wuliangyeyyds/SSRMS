@@ -47,7 +47,7 @@ export default {
   width: min(100%, 560px);
   margin: 0 auto;
   padding: 10px 10px calc(10px + env(safe-area-inset-bottom));
-  border-radius: 22px 22px 0 0;
+  border-radius: 16px 16px 0 0;
   box-shadow: 0 -12px 32px rgba(27, 39, 94, 0.08);
   border-top: 1px solid #e8edf5;
   background: rgba(255, 255, 255, 0.98);
@@ -59,7 +59,7 @@ export default {
   background: transparent;
   padding: 8px 4px;
   min-height: 58px;
-  border-radius: 12px;
+  border-radius: 10px;
   color: #70809a;
   display: flex;
   flex-direction: column;

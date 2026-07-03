@@ -12,7 +12,7 @@
 
 .mobile-hero {
     background: linear-gradient(135deg, #2f6bff, #68a1ff);
-    border-radius: 24px;
+    border-radius: 18px;
     padding: 20px;
     color: #fff;
     box-shadow: 0 18px 40px rgba(47, 107, 255, 0.18);
@@ -49,7 +49,7 @@
 .mobile-list-item,
 .mobile-stat {
     background: #fff;
-    border-radius: 18px;
+    border-radius: 14px;
     border: 1px solid rgba(234, 239, 248, 0.95);
     box-shadow: 0 10px 24px rgba(27, 39, 94, 0.06);
 }
@@ -138,7 +138,7 @@
 .mobile-outline-btn,
 .mobile-ghost-btn {
     min-height: 44px;
-    border-radius: 14px;
+    border-radius: 10px;
     padding: 10px 12px;
     font-size: 14px;
     font-weight: 700;
@@ -275,7 +275,7 @@
 .mobile-field textarea {
     width: 100%;
     border: 1px solid #dbe5f3;
-    border-radius: 14px;
+    border-radius: 10px;
     padding: 12px 14px;
     font-size: 15px;
     line-height: 1.4;
@@ -337,7 +337,7 @@
 
 .mobile-stat-compact {
     padding: 12px;
-    border-radius: 18px;
+    border-radius: 14px;
 }
 
 .mobile-stat-compact .mobile-stat-value {
@@ -372,7 +372,7 @@
 .mobile-inline-tip {
     margin-top: 12px;
     padding: 10px 12px;
-    border-radius: 14px;
+    border-radius: 10px;
     font-size: 12px;
     line-height: 1.6;
 }
@@ -412,7 +412,7 @@
 .mobile-content-block {
     margin-top: 12px;
     padding: 12px;
-    border-radius: 14px;
+    border-radius: 10px;
     background: #f8fbff;
 }
 

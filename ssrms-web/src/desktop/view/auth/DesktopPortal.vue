@@ -411,7 +411,7 @@ export default {
   max-width: 96vw;
   min-height: 540px;
   max-height: calc(100vh - 80px);
-  border-radius: 26px;
+  border-radius: 18px;
   overflow: hidden;
   background-color: #ffffff;
   box-shadow: 0 30px 80px rgba(15, 23, 42, 0.35);
@@ -432,7 +432,7 @@ export default {
 .logo-icon {
   width: 44px;
   height: 44px;
-  border-radius: 14px;
+  border-radius: 10px;
   background: #2563eb;
   display: flex;
   align-items: center;
@@ -586,7 +586,7 @@ export default {
   max-width: 95vw;
   max-height: 80vh;
   background: #ffffff;
-  border-radius: 18px;
+  border-radius: 12px;
   box-shadow: 0 24px 60px rgba(15, 23, 42, 0.45);
   display: flex;
   flex-direction: column;
@@ -632,7 +632,7 @@ export default {
   width: min(100%, 460px);
   min-height: auto;
   max-height: none;
-  border-radius: 30px;
+  border-radius: 18px;
   background: rgba(255,255,255,0.82);
   backdrop-filter: blur(20px);
   box-shadow: 0 24px 60px rgba(33, 52, 96, 0.14);
@@ -648,7 +648,7 @@ export default {
 .auth-wrapper-mobile .logo-title { font-size: 20px; }
 .auth-wrapper-mobile .logo-subtitle { font-size: 13px; }
 .auth-wrapper-mobile .form-input {
-  border-radius: 14px;
+  border-radius: 10px;
   min-height: 48px;
   border-color: #d8e2f6;
 }

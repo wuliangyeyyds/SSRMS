@@ -8,7 +8,6 @@ import org.springframework.web.bind.annotation.*;
 
 @RestController
 @RequestMapping("/quote")
-@CrossOrigin(origins = "http://localhost:8080") // 先按你本地开发环境放开
 public class QuoteController {
 
     private final QuoteService quoteService;
